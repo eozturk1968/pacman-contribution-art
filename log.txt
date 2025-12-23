@@ -1,1 +1,1 @@
-pacman art 10
+pacman art 11
