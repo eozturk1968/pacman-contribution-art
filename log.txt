@@ -1,1 +1,1 @@
-pacman art 30
+pacman art 31
