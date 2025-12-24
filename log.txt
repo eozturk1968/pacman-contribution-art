@@ -1,1 +1,1 @@
-pacman art 40
+pacman art 41
