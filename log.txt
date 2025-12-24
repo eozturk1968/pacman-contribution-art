@@ -1,1 +1,1 @@
-pacman art 27
+pacman art 28
