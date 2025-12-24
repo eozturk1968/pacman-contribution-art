@@ -1,1 +1,1 @@
-pacman art 35
+pacman art 36
