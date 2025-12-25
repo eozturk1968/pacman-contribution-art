@@ -1,1 +1,1 @@
-pacman art 50
+pacman art 51
