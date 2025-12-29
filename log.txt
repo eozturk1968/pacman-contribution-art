@@ -1,1 +1,1 @@
-pacman art 87
+pacman art 88
