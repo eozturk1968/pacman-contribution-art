@@ -1,1 +1,1 @@
-pacman art 81
+pacman art 82
