@@ -1,1 +1,1 @@
-pacman art 75
+pacman art 76
