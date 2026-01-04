@@ -1,1 +1,1 @@
-pacman art 205
+pacman art 206
