@@ -1,1 +1,1 @@
-pacman art 192
+pacman art 193
