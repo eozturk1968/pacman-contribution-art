@@ -1,1 +1,1 @@
-pacman art 225
+pacman art 226
