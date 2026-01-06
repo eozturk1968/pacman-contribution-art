@@ -1,1 +1,1 @@
-pacman art 240
+pacman art 241
