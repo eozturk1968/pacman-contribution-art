@@ -1,1 +1,1 @@
-pacman art 255
+pacman art 256
