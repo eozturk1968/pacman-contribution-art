@@ -1,1 +1,1 @@
-pacman art 260
+pacman art 261
