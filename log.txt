@@ -1,1 +1,1 @@
-pacman art 286
+pacman art 287
