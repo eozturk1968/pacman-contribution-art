@@ -1,1 +1,1 @@
-pacman art 300
+pacman art 301
