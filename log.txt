@@ -1,1 +1,1 @@
-pacman art 342
+pacman art 343
