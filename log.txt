@@ -1,1 +1,1 @@
-pacman art 405
+pacman art 406
