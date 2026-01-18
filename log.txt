@@ -1,1 +1,1 @@
-pacman art 525
+pacman art 526
