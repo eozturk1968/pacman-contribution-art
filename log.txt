@@ -1,1 +1,1 @@
-pacman art 504
+pacman art 505
