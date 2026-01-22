@@ -1,1 +1,1 @@
-pacman art 595
+pacman art 596
