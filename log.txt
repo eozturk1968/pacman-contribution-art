@@ -1,1 +1,1 @@
-pacman art 601
+pacman art 602
