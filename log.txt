@@ -1,1 +1,1 @@
-pacman art 700
+pacman art 701
