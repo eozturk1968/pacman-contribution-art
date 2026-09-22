@@ -1,1 +1,1 @@
-pacman art 768
+pacman art 769
