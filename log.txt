@@ -1,1 +1,1 @@
-pacman art 805
+pacman art 806
