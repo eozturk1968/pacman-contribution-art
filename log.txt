@@ -1,1 +1,1 @@
-pacman art 1005
+pacman art 1006
